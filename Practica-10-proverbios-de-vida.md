@@ -34,6 +34,12 @@ Un libro hermoso es una victoria ganada en todos los campos de batalla del pensa
 <br><br>
 </p>
 
+<p align="left"><href="Practica10ProverbiosA2.html "><img border="0" src="bote.gif"
+align="left">Mis Provervios favortiso </a></p>
+<p align="center"> <a href="Mihermanito.html "> Mi hermanito</a></p>
+<p align="right"> <a href="Migatito.html "> Mi gatito</a></p>
+</p>
+
 <hr align="cancer"size="1"> <br>
 <p align="lefe"> Regresar al curriculum. </p>
 <p align="right"> Responde mis preguntas </p>
