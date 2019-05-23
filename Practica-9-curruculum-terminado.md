@@ -35,6 +35,12 @@ muchos amigos y conocidos. <br> Me queda muy poco tiempo libre... y muchas <bv> 
 interessa ir a la disco, <br> curriculum durante una entrevista con usted. <br>
 </p>
 
+<p align="left"><href="Practica10ProverbiosA2.html "><img border="0" src="bote.gif"
+align="left">Mis Provervios favoritos </a></p>
+<p align="center"> <a href="Mihermanito.html "> Mi hermanito</a></p>
+<p align="right"> <a href="Migatito.html "> Mi gatito</a></p>
+</p>
+
 <p align="center"> Atentamente Alejandro </p>
 
 </BODY>
