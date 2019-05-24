@@ -41,8 +41,11 @@ align="left">Mis Provervios favoritos </a></p>
 </p>
 
 <hr align="cancer"size="1"> <br>
-<p align="lefe"> Regresar al curriculum. </p>
-<p align="right"> Responde mis preguntas </p>
+<p align="left"><a href="Practica11principalA4.html"> Regresar al curriculum. <img src="
+flecha.gif> </a>
+
+<p align="right"><a href="Pracica11PrincipalA4.html "> Responde mis preguntas </a>
+</p>
 
 </BODY>
 </HTML> 
